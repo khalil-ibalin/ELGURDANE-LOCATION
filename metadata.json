@@ -1,0 +1,8 @@
+{
+  "name": "ELGURDANE LOCATION",
+  "description": "Premium Moroccan car rental platform featuring dynamic fleet management, cinematic visuals, multilingual \u0026 multi-currency support, WhatsApp booking, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
